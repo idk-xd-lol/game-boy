@@ -1,6 +1,7 @@
 #ifndef GAMEBOY_H
 #define GAMEBOY_H
 
+<<<<<<< HEAD
 #include <stdint.h>
 #include <stdlib.h>
 #include <stdint.h>
@@ -38,5 +39,9 @@ typedef struct
   bool half_carry;
 
 } FlagsRegister;
+=======
+#include "cpu.h"
+#include "memory.h"
+>>>>>>> 5ded1ce (cpu and memory functions)
 
 #endif // !GAMEBOY_H
